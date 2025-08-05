@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Penerbit extends Model
+{
+    use HasFactory;
+
+    protected $table = 'penerbit';
+
+    protected $fillable = [
+        'kode_penerbit',
+        'nama_penerbit',
+        'verf_penerbit',
+    ];
+}
